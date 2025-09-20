@@ -1,0 +1,12 @@
+ollama==0.3.3
+langchain==0.2.0
+langchain-community==0.0.20
+whisper==1.1.10  # Or faster-whisper
+TTS==0.22.0  # Coqui TTS
+requests==2.32.3
+sqlite3  # Built-in
+moviepy==1.0.3
+opencv-python==4.9.0.80
+numpy==1.25.2
+base64  # Built-in
+pillow==10.1.0  # For image handling
